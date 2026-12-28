@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+@custom-variant dark (&:is(.dark *));
+:root {
+  --bg: #f2f5f1;
+  --fg: #162e29;
+  --panel: #fff;
+  --soft: #edf3ef;
+  --line: #d8e2dd;
+  --brand: #086953;
+  --sub: #50665e;
+  --error: #ba263e;
+}
+.dark {
+  color-scheme: dark;
+  --bg: #101c1b;
+  --fg: #effbf6;
+  --panel: #192a28;
+  --soft: #263d38;
+  --line: #405550;
+  --brand: #137c64;
+  --sub: #b0c7be;
+  --error: #ffa7a7;
+}
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-primary: var(--brand);
+  --color-primary-foreground: white;
+  --color-secondary: var(--soft);
+  --color-secondary-foreground: var(--fg);
+  --color-card: var(--panel);
+  --color-card-foreground: var(--fg);
+  --color-input: var(--line);
+  --color-border: var(--line);
+  --color-ring: #3caa91;
+  --color-accent: var(--soft);
+  --color-accent-foreground: var(--fg);
+  --color-muted: var(--soft);
+  --color-muted-foreground: var(--sub);
+  --color-destructive: var(--error);
+  --color-popover: var(--panel);
+  --color-popover-foreground: var(--fg);
+}
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}

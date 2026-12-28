@@ -4,8 +4,8 @@ import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { Controller, useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { Moon, Sun, Layers, Check } from 'lucide-react';
+import { Button } from '@/components/lifeos/button';
 import {
-  Button,
   Card,
   Input,
   FormField,
